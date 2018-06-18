@@ -1,1 +1,1 @@
-Welcome to the translator-website wiki!
+欢迎来到 NPC Translator！
