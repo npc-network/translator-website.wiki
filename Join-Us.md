@@ -11,8 +11,6 @@ NPC Translater 是其中的翻译社区，主要翻译区块链领域优质的�
 译者报名链接：
 https://jinshuju.net/f/6J5yGH
 
-------
-
 > 因为相信区块链的未来，我们有了 NPC   
 > 为了将区块链传递给更多人，我们有了 NPC Translator   
 > 因为守望，所以背负    
