@@ -6,8 +6,6 @@ NPC Translater 是其中的翻译社区，主要翻译区块链领域优质的�
 
 官网地址：https://t.npc.network
 
-------
-
 译者报名链接：
 https://jinshuju.net/f/6J5yGH
 
