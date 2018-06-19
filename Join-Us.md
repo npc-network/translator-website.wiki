@@ -1,6 +1,6 @@
 # NPC Translator Community成员招募
 
-NPC是一个非盈利的分布式区块链社区，专注于项目独立测评与线上 AMA。
+NPC 是一个非盈利的分布式区块链社区，专注于项目独立测评与线上 AMA。
 现在计划建立 NPC Translator Community，主要翻译区块链领域优质的文章、评论、白皮书等。
 
 译者报名链接：
