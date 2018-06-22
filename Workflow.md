@@ -13,7 +13,9 @@
 ![](http://ww1.sinaimg.cn/large/61d238c7ly1fsjsgy5bd2j21lo0wun56.jpg)
 - 译者点击 GitHub 右上角的 fork 按钮，将当前的代码库 fork 到自己的 GitHub 里
 ![](http://ww1.sinaimg.cn/large/61d238c7ly1fsjshkha8fj21qu0f0n0y.jpg)
-- 然后进入到自己的代码库里，直接编辑对应的 draft 文件
+- 然后进入到自己的代码库里，打开自己要翻译的 draft 文件
+![](http://ww1.sinaimg.cn/large/61d238c7ly1fsjtdu1ix8j20lx06oaax.jpg)
+- 直接编辑对应的 draft 文件
 ![](http://ww1.sinaimg.cn/large/61d238c7ly1fsjske3jc3j21no136149.jpg)
 - 翻译时保留英文，在英文下方添加中文翻译，方便校对
 ![](http://ww1.sinaimg.cn/large/61d238c7ly1fsjslt1pyej21no136dsv.jpg)
